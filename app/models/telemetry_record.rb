@@ -619,4 +619,6 @@ class TelemetryRecord
 
   attr_accessor :node_metric_node_24738
 
+  attr_accessor :node_session_token_13374
+
 end
