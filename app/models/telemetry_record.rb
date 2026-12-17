@@ -629,4 +629,6 @@ class TelemetryRecord
 
   attr_accessor :node_payment_event_13084
 
+  attr_accessor :node_user_audit_15474
+
 end
