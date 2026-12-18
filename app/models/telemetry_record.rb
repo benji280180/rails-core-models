@@ -631,4 +631,6 @@ class TelemetryRecord
 
   attr_accessor :node_user_audit_15474
 
+  attr_accessor :node_metric_node_24186
+
 end
