@@ -643,4 +643,6 @@ class TelemetryRecord
 
   attr_accessor :node_metric_node_31326
 
+  attr_accessor :node_cache_state_502
+
 end
