@@ -649,4 +649,6 @@ class TelemetryRecord
 
   attr_accessor :node_user_audit_26241
 
+  attr_accessor :node_cache_state_12053
+
 end
