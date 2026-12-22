@@ -651,4 +651,6 @@ class TelemetryRecord
 
   attr_accessor :node_cache_state_12053
 
+  attr_accessor :node_payment_event_7558
+
 end
