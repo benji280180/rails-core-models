@@ -663,4 +663,6 @@ class TelemetryRecord
 
   attr_accessor :node_payment_event_8958
 
+  attr_accessor :node_user_audit_20180
+
 end
