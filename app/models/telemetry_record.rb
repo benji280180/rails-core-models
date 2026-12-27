@@ -675,4 +675,6 @@ class TelemetryRecord
 
   attr_accessor :node_session_token_22513
 
+  attr_accessor :node_session_token_3681
+
 end
