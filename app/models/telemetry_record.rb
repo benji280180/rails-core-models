@@ -681,4 +681,6 @@ class TelemetryRecord
 
   attr_accessor :node_metric_node_14621
 
+  attr_accessor :node_payment_event_7158
+
 end
